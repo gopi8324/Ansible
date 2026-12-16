@@ -1,4 +1,12 @@
-[Ubuntu]
-192.168.10.0  package_name = apache2
-[RedHat]
-192.168.10.70 package_name = httpd
+node01 ansible_host=node01 ansible_password=caleston123
+node02 ansible_host=node02 ansible_password=caleston123
+node01 package_name=httpd
+node02 package_name=httpd
+[web_nodes]
+node01
+node02
+
+#[Ubuntu]
+#192.168.10.0  package_name = apache2
+#[RedHat]
+#192.168.10.70 package_name = httpd
