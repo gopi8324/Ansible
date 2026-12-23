@@ -6,6 +6,9 @@ node02 package_name=httpd
 node01
 node02
 
+[defaults]
+log_path = /var/log/ansible.log
+
 #[Ubuntu]
 #192.168.10.0  package_name = apache2
 #[RedHat]
